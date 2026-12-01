@@ -8,16 +8,16 @@
       "kraj": "PL"
     },
     "series": {
-      "2026-11-30": {
-        "temperatura": -6.0,
-        "predkosc_wiatru": 6.0,
-        "kierunek_wiatru": 140,
-        "wilgotnosc": 25.7,
+      "2026-12-01": {
+        "temperatura": -6.1,
+        "predkosc_wiatru": 17.0,
+        "kierunek_wiatru": 180,
+        "wilgotnosc": 12.9,
         "suma_opadu": 0.0,
         "cisnienie": null
       }
     },
-    "last_updated": "2026-11-30T14:00"
+    "last_updated": "2026-11-30T23:00"
   },
   "zakopane": {
     "meta": {
@@ -27,8 +27,18 @@
       "alt": 857,
       "kraj": "PL"
     },
-    "series": {},
-    "last_updated": null
+    "series": {
+      "2026-12-01": {
+        "temperatura": -8.5,
+        "predkosc_wiatru": 5.4,
+        "kierunek_wiatru": 172,
+        "wilgotnosc": 40,
+        "suma_opadu": 0.0,
+        "cisnienie": 927.5,
+        "godzina_pomiaru": "2026-12-01T06:00"
+      }
+    },
+    "last_updated": "2026-12-01T06:00"
   },
   "morskie_oko": {
     "meta": {
@@ -38,8 +48,18 @@
       "alt": 1395,
       "kraj": "PL"
     },
-    "series": {},
-    "last_updated": null
+    "series": {
+      "2026-12-01": {
+        "temperatura": -5.2,
+        "predkosc_wiatru": 2.5,
+        "kierunek_wiatru": 14,
+        "wilgotnosc": 27,
+        "suma_opadu": 0.0,
+        "cisnienie": 865.0,
+        "godzina_pomiaru": "2026-12-01T06:00"
+      }
+    },
+    "last_updated": "2026-12-01T06:00"
   },
   "hala_gasienicowa": {
     "meta": {
@@ -49,8 +69,18 @@
       "alt": 1520,
       "kraj": "PL"
     },
-    "series": {},
-    "last_updated": null
+    "series": {
+      "2026-12-01": {
+        "temperatura": -3.2,
+        "predkosc_wiatru": 15.5,
+        "kierunek_wiatru": 187,
+        "wilgotnosc": 21,
+        "suma_opadu": 0.0,
+        "cisnienie": 843.0,
+        "godzina_pomiaru": "2026-12-01T06:00"
+      }
+    },
+    "last_updated": "2026-12-01T06:00"
   },
   "dolina_chocholowska": {
     "meta": {
@@ -61,17 +91,17 @@
       "kraj": "PL"
     },
     "series": {
-      "2026-11-30": {
-        "temperatura": -6.0,
-        "predkosc_wiatru": 6.5,
-        "kierunek_wiatru": 25,
-        "wilgotnosc": 51,
+      "2026-12-01": {
+        "temperatura": -9.7,
+        "predkosc_wiatru": 7.9,
+        "kierunek_wiatru": 4,
+        "wilgotnosc": 45,
         "suma_opadu": 0.0,
-        "cisnienie": 919.6,
-        "godzina_pomiaru": "2026-11-30T16:00"
+        "cisnienie": 917.9,
+        "godzina_pomiaru": "2026-12-01T06:00"
       }
     },
-    "last_updated": "2026-11-30T16:00"
+    "last_updated": "2026-12-01T06:00"
   },
   "lomnica": {
     "meta": {
@@ -82,17 +112,17 @@
       "kraj": "SK"
     },
     "series": {
-      "2026-11-30": {
-        "temperatura": -10.8,
-        "predkosc_wiatru": 31.7,
-        "kierunek_wiatru": 177,
-        "wilgotnosc": 25,
+      "2026-12-01": {
+        "temperatura": -8.9,
+        "predkosc_wiatru": 23.0,
+        "kierunek_wiatru": 203,
+        "wilgotnosc": 27,
         "suma_opadu": 0.0,
-        "cisnienie": 756.3,
-        "godzina_pomiaru": "2026-11-30T16:00"
+        "cisnienie": 755.9,
+        "godzina_pomiaru": "2026-12-01T06:00"
       }
     },
-    "last_updated": "2026-11-30T16:00"
+    "last_updated": "2026-12-01T06:00"
   },
   "strbske_pleso": {
     "meta": {
@@ -103,17 +133,17 @@
       "kraj": "SK"
     },
     "series": {
-      "2026-11-30": {
-        "temperatura": -2.9,
-        "predkosc_wiatru": 9.4,
-        "kierunek_wiatru": 51,
-        "wilgotnosc": 15,
+      "2026-12-01": {
+        "temperatura": -3.1,
+        "predkosc_wiatru": 7.6,
+        "kierunek_wiatru": 347,
+        "wilgotnosc": 17,
         "suma_opadu": 0.0,
-        "cisnienie": 874.9,
-        "godzina_pomiaru": "2026-11-30T16:00"
+        "cisnienie": 873.2,
+        "godzina_pomiaru": "2026-12-01T06:00"
       }
     },
-    "last_updated": "2026-11-30T16:00"
+    "last_updated": "2026-12-01T06:00"
   },
   "tatrzanska_kotlina": {
     "meta": {
@@ -124,16 +154,16 @@
       "kraj": "SK"
     },
     "series": {
-      "2026-11-30": {
-        "temperatura": -9.8,
-        "predkosc_wiatru": 41.0,
-        "kierunek_wiatru": 162,
-        "wilgotnosc": 34,
+      "2026-12-01": {
+        "temperatura": -8.4,
+        "predkosc_wiatru": 24.5,
+        "kierunek_wiatru": 180,
+        "wilgotnosc": 31,
         "suma_opadu": 0.0,
-        "cisnienie": 785.3,
-        "godzina_pomiaru": "2026-11-30T16:00"
+        "cisnienie": 784.4,
+        "godzina_pomiaru": "2026-12-01T06:00"
       }
     },
-    "last_updated": "2026-11-30T16:00"
+    "last_updated": "2026-12-01T06:00"
   }
 }
