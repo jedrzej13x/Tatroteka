@@ -2597,9 +2597,17 @@
         "wazne_do": null,
         "opis": null,
         "kolor": "#8BC34A"
+      },
+      "2027-01-02": {
+        "stopien": null,
+        "stopien_nazwa": null,
+        "tendencja": null,
+        "wazne_do": null,
+        "opis": null,
+        "kolor": null
       }
     },
-    "last_updated": "2027-01-01T22:37"
+    "last_updated": "2027-01-02T09:48+00:00"
   },
   "hzs_zachodnie_tatry": {
     "meta": {
@@ -3358,8 +3366,16 @@
         "wazne_do": null,
         "opis": null,
         "kolor": "#8BC34A"
+      },
+      "2027-01-02": {
+        "stopien": null,
+        "stopien_nazwa": null,
+        "tendencja": null,
+        "wazne_do": null,
+        "opis": null,
+        "kolor": null
       }
     },
-    "last_updated": "2027-01-01T22:37"
+    "last_updated": "2027-01-02T09:48+00:00"
   }
 }
